@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Te Invito a mi Fiesta!</title>
+    <style>
+        /* Estilos generales y fondo del cuerpo */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-image: url(fondov.png); 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            display: flex; 
+            justify-content: center; /* Centrado horizontal */
+            align-items: center; /* Centrado vertical */
+            min-height: 100vh; /* Ocupa toda la altura de la ventana */
+        }
+        
+        /* Contenedor del enlace */
+        .invitation-link {
+            display: inline-block;
+            border: none;
+            text-decoration: none; 
+            line-height: 0; 
+        }
+
+        /* Estilo de la imagen usada como botón */
+        .invitation-button-image {
+            width: 300px; 
+            height: auto;
+            border: none;
+            cursor: pointer;
+            transition: transform 0.2s ease;
+            
+            /* --- CAMBIO AQUÍ: BORDES REDONDEADOS --- */
+            border-radius: 15px; /* Aplica un radio de 15 píxeles a las esquinas */
+            /* -------------------------------------- */
+        }
+
+        /* Efecto de 'presionar' o hacer zoom al pasar el mouse */
+        .invitation-button-image:hover {
+            transform: scale(1.1); 
+        }
+
+        /* Media Query para hacerlo más responsive en pantallas muy pequeñas */
+        @media (max-width: 480px) {
+            .invitation-button-image {
+                width: 200px; 
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="invitacion.html" class="invitation-link">
+        <img src="entrada.png" 
+             alt="Botón para Ver Invitación" 
+             class="invitation-button-image">
+    </a>
+</body>
+</html>

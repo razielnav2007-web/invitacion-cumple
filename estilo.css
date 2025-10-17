@@ -1,0 +1,177 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-image: url(fondohtml.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    margin:0px;
+    padding: 20px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.invitation-card {
+    background-color: #f9dcd7;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+    overflow: hidden;
+    position: relative; /* Clave para posicionamiento absoluto de las esquinas */
+    padding: 15px; 
+}
+
+/* --- ESTILOS PARA IMÁGENES DE ESQUINA (MÍNIMAMENTE ESQUINADAS) --- */
+.corner-image {
+    position: absolute; /* Clave para mover */
+    width: 90px;
+    height: auto;
+    z-index: 10; 
+    filter: drop-shadow(2px 2px 3px rgba(0,0,0,0.2));
+}
+
+/* Ajuste: Mueve la imagen solo un 1% de su tamaño para que toque la esquina interna, no la externa. */
+.top-left {
+    top: 0;
+    left: 0;
+    transform: translate(1%, 1%); 
+}
+
+.top-right {
+    top: 0;
+    right: 0;
+    transform: translate(-1%, 1%);
+}
+
+.bottom-left {
+    bottom: 0;
+    left: 0;
+    transform: translate(1%, -1%);
+}
+
+.bottom-right {
+    bottom: 0;
+    right: 0;
+    transform: translate(-1%, -1%);
+}
+/* ----------------------------------------------------------- */
+
+
+.farm-header {
+    background-color: #f9dcd7;
+    padding: 20px;
+}
+
+.barn-image {
+    max-width: 150px;
+    margin-bottom: 10px;
+}
+
+.farm-header h1 {
+    margin: 0;
+    color: #b44d94;
+    font-size: 5em;
+}
+
+.invitation-content {
+    padding: 20px;
+}
+
+.event-details {
+    margin: 20px 0;
+    color: #45385b;
+}
+
+.event-details p {
+    margin: 5px 0;
+    font-size: 1.1em;
+}
+
+.additional-message {
+    font-size: 2em;
+    font-style: italic;
+    color: #555;
+}
+
+.farm-animals {
+    background-color: #f9dcd7;
+    padding: 5px;
+    display: flex; /* Usamos flexbox para alinear la imagen, texto, imagen */
+    justify-content: center; /* Centra horizontalmente todo el contenido */
+    align-items: center; /* Centra verticalmente los elementos */
+    gap: 10px; /* Espacio entre la imagen, el texto y la otra imagen */
+    flex-wrap: wrap; /* Permite que los elementos se envuelvan en pantallas pequeñas */
+}
+
+.farm-animal {
+    font-family: 'Pacifico', sans-serif;
+    color: #d47a31;
+    font-size: 30px;
+    font-weight: lighter;
+    white-space: nowrap; /* Evita que el texto "Primer Añito" se divida */
+}
+
+/* --- NUEVOS ESTILOS PARA IMÁGENES LATERALES --- */
+.animal-side-image {
+    width: 50px; /* Tamaño de las imágenes laterales, ajusta según necesidad */
+    height: auto;
+    vertical-align: middle; /* Alinea la imagen con el texto del medio */
+}
+/* ----------------------------------------------- */
+
+.h1x{
+    font-family: 'Titan One', sans-serif;
+    font-size: 10px; 
+    font-weight: lighter; 
+    font-style: italic;
+}
+.ph2{
+    font-family: 'Dancing Script', sans-serif;
+    color: #d47a31;
+    font-size: 40px; 
+    font-weight: lighter;
+    font-style: italic;
+}
+
+/* --- Estilos Responsivos --- */
+@media (max-width: 480px) {
+    .farm-header h1 {
+        font-size: 1.5em;
+    }
+
+    .celebrant-name {
+        font-size: 2em;
+    }
+
+    .farm-animal {
+        font-size: 24px; /* Ajusta el tamaño del texto en móviles */
+    }
+    
+    /* Ajustes responsivos para las esquinas (Mínimo desplazamiento) */
+    .corner-image {
+        width: 30px; 
+    }
+    .top-left {
+        transform: translate(1%, 1%); 
+    }
+    .top-right {
+        transform: translate(-1%, 1%);
+    }
+    .bottom-left {
+        transform: translate(1%, -1%);
+    }
+    .bottom-right {
+        transform: translate(-1%, -1%);
+    }
+
+    /* Ajuste para las imágenes laterales en móviles */
+    .animal-side-image {
+        width: 35px; /* Reduce el tamaño en móviles */
+    }
+    .farm-animals {
+        gap: 5px; /* Reduce el espacio en móviles */
+    }
+}
